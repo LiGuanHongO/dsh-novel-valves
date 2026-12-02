@@ -1,0 +1,28 @@
+{
+  "name": "@local/dsh-novel-valves",
+  "version": "1.0.0",
+  "private": true,
+  "description": "小说阀门：章节机械检查、账本校验、已发布冻结、补圆闭环、交付检查",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "assets",
+    "README.md",
+    "LICENSE",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

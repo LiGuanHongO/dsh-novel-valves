@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Novel valves",
+    "description": "Turns a novel project's quality valves into tools: chapter checks, ledger consistency, published-chapter freezing, backfill closure, and delivery checks.",
+    "detail": "docs/DETAIL.md"
+  }
+}

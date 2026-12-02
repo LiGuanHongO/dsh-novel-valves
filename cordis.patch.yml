@@ -1,0 +1,5 @@
+- insert:
+    - id: novel-valves
+      name: '@local/dsh-novel-valves'
+      config:
+        root: 'D:\\Novel\\《我能看见宝贝》'
