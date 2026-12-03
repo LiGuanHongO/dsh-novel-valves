@@ -6,8 +6,10 @@
 
 ## 安装
 
-```bash
-dsh plugin --profile desktop add <本仓库路径或 npm 包名>
+直接从 GitHub 安装（不需要 npm）：
+
+```powershell
+dsh plugin add --profile desktop https://github.com/LiGuanHongO/dsh-novel-valves
 ```
 
 或在 DSH Desktop 的 **设置 → 插件 → 添加插件** 选择本目录。
